@@ -55,7 +55,7 @@ Se o Vercel CLI não estiver logado (`vercel whoami` falha), rode `vercel login`
 
 ### Passo 2 · Baixar este repositório
 ```bash
-git clone <URL-DESTE-REPOSITORIO> analise-amep
+git clone https://github.com/jvconstanski/analise-amep-concorrencia-06-2026 analise-amep
 cd analise-amep
 ```
 Se o repositório for privado e o clone falhar por permissão, peça para a pessoa autenticar o GitHub (`gh auth login`) ou aceitar o convite de acesso. Não peça token.
@@ -195,7 +195,7 @@ Responda com: (a) o que foi publicado e em qual time/projeto, (b) os dois links 
 Se quiser iniciar a tarefa, abra o Codex numa pasta vazia e cole:
 
 ```
-Clone o repositório <URL-DO-REPOSITORIO> e leia o PLAYBOOK.md inteiro antes de qualquer ação.
+Clone o repositório https://github.com/jvconstanski/analise-amep-concorrencia-06-2026 e leia o PLAYBOOK.md inteiro antes de qualquer ação.
 Siga o playbook para publicar as duas páginas na Vercel da LG Mobilidade Urbana, em
 lgmobilidadeurbana.com/analise-amep-lote1 e lgmobilidadeurbana.com/analise-amep-lotes2e3.
 Faça as perguntas da seção 4 primeiro, publique em prévia, me mostre os links e só vá para
