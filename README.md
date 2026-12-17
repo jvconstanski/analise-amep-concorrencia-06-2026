@@ -9,7 +9,7 @@ Dois dashboards em HTML único e offline, que comparam o edital suspenso (jul/20
 
 Cada `index.html` é autossuficiente (fontes, logos, dados e script embutidos): não tem build, não chama API e não precisa de internet para abrir.
 
-**Para publicar na Vercel da LG Mobilidade Urbana, siga o [PLAYBOOK.md](PLAYBOOK.md)** (escrito para uma IA, como o Codex, executar com a pessoa).
+**Para publicar na Vercel da LG Mobilidade Urbana, siga o [PLAYBOOK.md](PLAYBOOK.md)** (escrito para uma IA, como o Codex, executar sozinha: basta colar o conteúdo dele no chat).
 
 Os dois já estão no ar, como cópia de teste, em `amep-comparativo-lote1.pages.dev` e `amep-comparativo-lotes23.pages.dev` (Cloudflare Pages, sem indexação).
 
